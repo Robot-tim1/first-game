@@ -121,6 +121,7 @@ hurtbox = NodePath("hurtzone")
 health_module = NodePath("HealthModule")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=670290236]
+visible = false
 position = Vector2(0, -6.5)
 shape = SubResource("RectangleShape2D_8vrlf")
 
@@ -135,14 +136,17 @@ self_entity = NodePath("..")
 collision = NodePath("CollisionShape2D")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="hurtzone" unique_id=1981245411]
+visible = false
 position = Vector2(0, -6.5)
 shape = SubResource("RectangleShape2D_1vivr")
 
 [node name="RayCastRight" type="RayCast2D" parent="." unique_id=1131939960]
+visible = false
 position = Vector2(-2, -7)
 target_position = Vector2(10, 0)
 
 [node name="RayCastLeft" type="RayCast2D" parent="." unique_id=1269243310]
+visible = false
 position = Vector2(2, -7)
 target_position = Vector2(-10, 0)
 

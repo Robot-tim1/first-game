@@ -184,6 +184,7 @@ animation = &"spin"
 autoplay = "spin"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=766272559]
+visible = false
 shape = SubResource("CircleShape2D_1vivr")
 
 [node name="PickUpSound" type="AudioStreamPlayer2D" parent="." unique_id=537304868]

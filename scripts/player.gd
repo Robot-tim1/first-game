@@ -98,7 +98,7 @@ func _handle_animation(direction: float) -> void:
 	elif direction < 0:
 		animated_sprite.flip_h = true
 
-	var current_state := _get_current_move(direction)
+	var current_state: String = _get_current_move(direction)
 	if current_state:
 		animated_sprite.play(current_state)
 
@@ -140,7 +140,7 @@ func _physics_process(delta: float) -> void:
 	_handle_jump()
 	_handle_roll()
 
-	var direction := Input.get_axis("move_left", "move_right")
+	var direction: float = Input.get_axis("move_left", "move_right")
 
 	_handle_animation(direction)
 	_handle_movement(direction)

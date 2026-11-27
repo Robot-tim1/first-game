@@ -67,7 +67,7 @@ func _on_next_level() -> void:
 		current_level.queue_free()
 
 	current_level_number += 1
-	if current_level_number >= LEVEL_PATHS.size() - 1:
+	if current_level_number >= LEVEL_PATHS.size():
 		current_level_number = 1
 
 	var level_scene: PackedScene = load(LEVEL_PATHS[current_level_number])

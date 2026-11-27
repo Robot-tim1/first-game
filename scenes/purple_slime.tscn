@@ -121,6 +121,7 @@ hurtbox = NodePath("hurtzone")
 health_module = NodePath("HealthModule")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=959213762]
+visible = false
 position = Vector2(0, -6.5)
 shape = SubResource("RectangleShape2D_p4tba")
 
@@ -135,26 +136,32 @@ self_entity = NodePath("..")
 collision = NodePath("CollisionShape2D")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="hurtzone" unique_id=1981245411]
+visible = false
 position = Vector2(0, -6.5)
 shape = SubResource("RectangleShape2D_1vivr")
 
 [node name="RayCastRight" type="RayCast2D" parent="." unique_id=1131939960]
+visible = false
 position = Vector2(-2, -7)
 target_position = Vector2(10, 0)
 
 [node name="RayCastRightDown" type="RayCast2D" parent="." unique_id=605076938]
+visible = false
 position = Vector2(10, -7)
 target_position = Vector2(0, 12)
 
 [node name="RayCastLeft" type="RayCast2D" parent="." unique_id=1269243310]
+visible = false
 position = Vector2(2, -7)
 target_position = Vector2(-10, 0)
 
 [node name="RayCastLeftDown" type="RayCast2D" parent="." unique_id=1908077723]
+visible = false
 position = Vector2(-10, -7)
 target_position = Vector2(0, 12)
 
 [node name="HealthModule" parent="." unique_id=1615650197 instance=ExtResource("4_o0hry")]
+visible = false
 
 [connection signal="death" from="HealthModule" to="." method="_on_health_module_death"]
 [connection signal="hurt" from="HealthModule" to="." method="_on_health_module_hurt"]
