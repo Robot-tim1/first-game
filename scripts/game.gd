@@ -5,7 +5,7 @@ extends Node2D
 var player_scene: PackedScene = preload("res://scenes/player.tscn")
 
 # default level number is -1
-var current_level_number: int = 1
+var current_level_number: int = 2
 var current_level_scene: PackedScene
 var current_level: Node
 var player: Player
